@@ -1,21 +1,19 @@
-﻿![Hi, I’m Tayyab — Full-stack developer](./banner.svg)
+![Hi, I’m Tayyab — Full-stack developer](./banner.svg)
 
-I build web apps in Python and TypeScript and write Java programs to explore how things work. Here are a few places to start.
+I build full-stack applications, with a focus on Java backends, payments and digital identity.
 
-### Featured project
+## Featured projects
 
-**[ProjectFlow ↗](https://github.com/luffy-5482/project-management)**
+### 🏠 [PG Management System](https://github.com/luffy-5482/PG-Management-Systems/tree/Backend)
 
-A workspace for organizing projects and tracking tasks. The React interface talks to a FastAPI backend that stores data in PostgreSQL and uses Redis for caching and rate limiting.
+A platform for managing paying guest accommodation. Property owners can organize floors and rooms, list amenities and add photos. The backend also handles bookings and payments.
 
-[Explore the code](https://github.com/luffy-5482/project-management) · [Try the API and load tests](https://github.com/luffy-5482/project-management/blob/HEAD/TESTING_GUIDE.md)
+[Backend](https://github.com/luffy-5482/PG-Management-Systems/tree/Backend) · [Frontend](https://github.com/luffy-5482/PG-Management-Systems/tree/FrontEnd)
 
-### More in Java
+### 🪪 [Inji Wallet](https://github.com/luffy-5482/inji/tree/dev)
 
-| Project | What’s inside |
-| :--- | :--- |
-| [Course management](https://github.com/luffy-5482/course-management-system-) | Separate classes for students, professors and administrators. |
-| [Command-line interface](https://github.com/luffy-5482/java-comand-line-interface) | A Java project built around terminal interaction. |
-| [LeetCode notebook](https://github.com/luffy-5482/leet) | My solutions to coding interview problems. |
+My work on digital identity focuses on the sign-in and consent flow. The eSignet code shows how the interface connects to OAuth and OpenID Connect services.
+
+[Identity service](https://github.com/luffy-5482/inji/tree/dev/esignet/esignet-service) · [Sign-in and consent UI](https://github.com/luffy-5482/inji/tree/dev/esignet/oidc-ui)
 
 [Browse all repositories →](https://github.com/luffy-5482?tab=repositories)
