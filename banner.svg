@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 260" width="1080" height="260">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171940"/><stop offset=".52" stop-color="#95518a"/><stop offset=".76" stop-color="#ff956e"/></linearGradient>
+<linearGradient id="night"><stop stop-color="#101630"/><stop offset=".38" stop-color="#151938" stop-opacity=".94"/><stop offset=".76" stop-color="#201743" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1080" height="260" fill="url(#sky)"/>
+<circle cx="838" cy="154" r="85" fill="#ff9975" opacity=".25"/>
+<circle cx="838" cy="154" r="70" fill="#ffdf96"/>
+<path fill="#543966" d="M460 190L630 137 680 160 702 154 780 190 934 180 993 141 1010 145 1080 98V215H460Z"/>
+<path fill="#20244e" d="M0 186H1080V260H0Z"/>
+<path stroke="#fa9878" stroke-width="4" d="M778 190h119m-97 9h77m-66 10h86m-99 12h52m-15 13h49m-69 15h32"/>
+<path stroke="#7870af" stroke-width="3" d="M534 202h102m27 16h66m-137 20h102m246-36h62m-46 27h100m-315 14h39"/>
+<path fill="#121732" d="M725 178H850L832 195H744ZM787 73V174H734Q773 134 787 73M792 94L837 173H792ZM787 74V58L755 65Z"/>
+<path stroke="#211938" fill="none" stroke-width="3" d="M893 76q10-3 16 5q3-9 15-11m-57-18q8 0 12 5q4-7 12-7"/>
+<rect width="1080" height="260" fill="url(#night)"/>
+<path fill="#fff7de" d="M578 38l2 7 7 2-7 2-2 7-2-7-7-2 7-2ZM706 75l1 4 5 1-5 1-1 5-1-5-5-1 5-1ZM998 34l1 4 5 1-5 1-1 5-1-5-5-1 5-1Z"/>
+<text x="58" y="65" fill="#ffbf96" font-family="monospace" font-size="20" letter-spacing="4">@LUFFY-5482</text>
+<text x="54" y="151" fill="#fff9eb" font-family="Arial,sans-serif" font-weight="700" font-size="86">Hi, I’m Tayyab</text>
+<text x="58" y="206" fill="#d9dcff" font-family="Arial,sans-serif" font-size="30">Full-stack developer</text>
+</svg>
